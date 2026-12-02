@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hello, I'm Aaron 
 
-<!--
-**aaronhunt25/aaronhunt25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third year **Data Science student at Dublin City University (DCU)**.
 
-Here are some ideas to get you started:
+I'm particularly interested in statistics and using data analytics to solve real world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on developing my machine learning skills and applying them to practical projects.
+
+My projects will reflect my interests, particularly:
+- 💊 **Pharmaceutical Analytics**
+- 📊 **Insurance & Risk Analytics**
+- ⚽ **Sports Analytics** - although my data driven solutions may be a little biased in this area!
+
+Check out my [LinkedIn](https://www.linkedin.com/in/ahunt25/).
